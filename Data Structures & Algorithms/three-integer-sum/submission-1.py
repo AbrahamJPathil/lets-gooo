@@ -1,7 +1,7 @@
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
         nums.sort()
-        res = []
+        res = set()
         for i,n in enumerate(nums):
             coll = {}
             start = i + 1
@@ -17,4 +17,6 @@ class Solution:
                     res.add(tuple([nums[i],nums[start],nums[end]]))
                     break
         
-        return res
+        return list(res)
+
+        

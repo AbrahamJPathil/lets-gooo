@@ -1,6 +1,8 @@
 from collections import deque
 class Solution:
     def isValid(self, s: str) -> bool:
+        if(len(s)%2 != 0):
+            return False
         coll = deque()
         for c in s:
             if(c == '('):
